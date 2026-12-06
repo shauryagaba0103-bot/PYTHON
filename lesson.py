@@ -11,3 +11,5 @@ print("Hi my name is",name,".My favourite number is",favouritenumber,".My favour
 
 response=input("Did you like my program?")
 print(response)
+import keyword
+print(keyword.kwlist)
