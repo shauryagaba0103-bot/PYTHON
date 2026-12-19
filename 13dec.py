@@ -1,5 +1,4 @@
 a= "naman"
-b=(a[::1])
-c= (a[::1])
-d= b == c
-print(type[d])
+b=a[0::5]
+c= a[::1]
+print(b)
