@@ -1,4 +1,4 @@
-a = int(input("ENTER A NUMBER"))
+a = float(input("ENTER A NUMBER"))
 b = 3
 if a > b:
     print(a,"is greater than b")
