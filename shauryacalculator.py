@@ -19,7 +19,7 @@ if b == "%":
     print(a/100)
 if b == "x**2":
     print(a**2)
-if b == "X":
+if b == "X" or b == "C" or b == "CE":
     print("Please run the program again")
 if b == "/":
     print(a/c)
@@ -33,6 +33,7 @@ if b == "//":
     print(a//c)
 if b == "+/-":
     print(-a)
+
 
 
    
