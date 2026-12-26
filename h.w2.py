@@ -1,4 +1,4 @@
-while True:
-    a = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
-    
-    print("FIZZ")
+
+for a in range(1,16):
+         if a % 3 == 0:
+             print(a,"FIZZ")
