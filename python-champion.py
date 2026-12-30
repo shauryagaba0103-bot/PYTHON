@@ -3,9 +3,8 @@ hearts = 5
 
 for attempt in range(5):
     guess = int(input("ENTER A NUMBER: "))
-    hearts = hearts - 1  # Lose 1 heart per guess
-    distance = abs(secret - guess)  # How far away the guess is
-
+    hearts = hearts - 1  
+    distance = (secret - guess) 
     if distance == 0:
         print("CORRECT GUESS! ❤ left =", hearts)
         break
