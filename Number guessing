@@ -1,0 +1,88 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyP9NoJk40oto9kz2gjKRy/+",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/shauryagaba0103-bot/PYTHON/blob/main/Number%20guessing\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "_loE3c3o55Sz",
+        "outputId": "ac4f5db9-e90b-4b8c-b91e-14a6fa2172cb"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "ENTER A NUMBER: 45\n",
+            "CORRECT GUESS! ❤ left = 4\n"
+          ]
+        }
+      ],
+      "source": [
+        "secret = 45\n",
+        "hearts = 5\n",
+        "\n",
+        "for attempt in range(5):\n",
+        "    guess = int(input(\"ENTER A NUMBER: \"))\n",
+        "    hearts = hearts - 1  # Lose 1 heart per guess\n",
+        "    distance = (secret - guess)  # How far away the guess is\n",
+        "\n",
+        "    if distance == 0:\n",
+        "        print(\"CORRECT GUESS! ❤ left =\", hearts)\n",
+        "        break\n",
+        "    elif distance <= 10:\n",
+        "        print(\"Hint = HOT! ❤ left =\", hearts)\n",
+        "    else:\n",
+        "        print(\"Hint = COLD! ❤ left =\", hearts)\n",
+        "else:\n",
+        "    print(\"YOU LOST! CORRECT NO. IS\", secret)\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "Z5VuqT9IiQvq"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "FqR6xONdiQ1_"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
