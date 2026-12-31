@@ -1,0 +1,12 @@
+a = int(input("HOW MUCH NO.S YOU WANT TO PRINT"))
+b = 0
+c = 1
+i = 1 #start counter
+print(b,end= ",")
+print(c,end= ",")
+while i <=a:
+    d = b + c
+    b = c
+    c = d
+    i+= 1
+    print(d,end= ",")
